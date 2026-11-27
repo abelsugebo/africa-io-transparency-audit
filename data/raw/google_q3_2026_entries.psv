@@ -1,6 +1,8 @@
 # Google Influence Operations Bulletin Q3 2026
 # Source: https://blog.google/security/influence-operations-bulletin-q3-2026/
 # Published: 2026-10-30 (page states "last updated on October 30, 2026")
+# Archived: https://web.archive.org/web/20261127233556/https://blog.google/security/influence-operations-bulletin-q3-2026/
+# Verified 2026-11-27 against the live page: every entry matches on asset counts, linked-to country and languages (verification/).
 # Transcribed 2026-11-27 via web fetch; two independent extraction passes agreed on all Africa-related entries and the 93-entry total.
 # Format: month|entry_no|assets|linked_to|languages|description
 # assets codes: YT=YouTube channels, BLOG=Blogger blogs, ADS=Ads accounts, DOMAIN=domains blocked from Google News/Discover, PLAY=Play developer accounts

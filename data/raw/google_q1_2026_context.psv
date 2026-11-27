@@ -1,10 +1,11 @@
 # Google Influence Operations Bulletin Q1 2026 -- CONTEXT ONLY (published 2026-05-08, outside the pilot window)
 # Source: https://blog.google/security/influence-operations-bulletin-q1-2026/
-# Only totals and the Africa-related entries were transcribed (quotes are excerpts). Not part of the coded sample.
-# TOTAL_ENTRIES=91 (Jan 30, Feb 29, Mar 32); ENTRIES_WITHOUT_LINKED_TO=9 (none Africa-related)
-# month|linked_to|languages|excerpt
-Jan|Sudan|Arabic|"supportive of the Sudanese Rapid Support Forces"
-Feb|Bangladesh|French|"supportive of a Beninese politician"
-Feb|Kenya|Amharic, English, Oromo, Somali|"supportive of Somalia"
-Feb|Iran|Arabic, English, Farsi, French, Swahili|(target not stated; Swahili content)
-Mar|Iran|Azerbaijani, Farsi, Swahili|"supportive of the Iranian government"
+# Archived: https://web.archive.org/web/20261127234823/https://blog.google/security/influence-operations-bulletin-q1-2026/
+# Verified on the live page 2026-11-27: TOTAL_ENTRIES=91 (Jan 30, Feb 29, Mar 32); ENTRIES_WITHOUT_LINKED_TO=9 (none Africa-related)
+# Outside leads credited: Feb #6 (Meta). Only totals and the Africa-related entries are recorded; not part of the coded sample.
+# month|entry_no|linked_to|languages|verbatim content clause
+Jan|25|Sudan|Arabic|supportive of the Sudanese Rapid Support Forces and critical of the Sudanese Armed Forces (10 YouTube channels, 13 domains)
+Feb|2|Bangladesh|French|supportive of a Beninese politician (148 YouTube channels)
+Feb|11|Iran|Arabic, English, Farsi, French, Swahili|supportive of the Iranian government and critical of Israel and the United States (7 YouTube channels)
+Feb|13|Kenya|Amharic, English, Oromo, Somali|supportive of Somalia and critical of Ethiopia (1 Ads account)
+Mar|14|Iran|Azerbaijani, Farsi, Swahili|supportive of the Iranian government and critical of Israel and the United States (5 YouTube channels, 15 domains)

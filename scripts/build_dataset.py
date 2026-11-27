@@ -108,6 +108,9 @@ GOOGLE = [
      "url": "https://blog.google/security/influence-operations-bulletin-q3-2026/",
      "publication_date": "2026-10-30", "period": "2026-07-01/2026-09-30", "rid": "GQ3"},
 ]
+# Entries whose text says "We received leads from X that supported us in this investigation" (live page, 27 Nov 2026)
+GOOGLE_LEADS = {"GQ3-Aug-14": "leads from Anthropic", "GQ3-Aug-18": "leads from Amnesty International",
+                "GQ3-Aug-26": "leads from Meta", "GQ3-Sep-03": "leads from Meta"}
 ASSET_NAMES = {"YT": "youtube_channels", "BLOG": "blogger_blogs", "ADS": "ads_accounts",
                "DOMAIN": "news_domains_blocked", "PLAY": "play_developers"}
 
@@ -157,7 +160,7 @@ def google_records() -> list[dict]:
                 "ai_involvement": ND,
                 "public_indicators_count": 0,
                 "africa_facing_indicators": 0,
-                "detection_source": ND,
+                "detection_source": GOOGLE_LEADS.get(f"{g['rid']}-{month}-{int(no):02d}", ND),
                 "local_partner_credited": "no",
                 "disarm_techniques": "",
                 "evidence_notes": "One-line bulletin entry.",

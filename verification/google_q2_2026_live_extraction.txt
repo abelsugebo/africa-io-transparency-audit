@@ -1,0 +1,160 @@
+# Extracted 2026-11-27 from the live page with in-browser JavaScript (month, entry no., assets, linked-to, languages).
+# Apr #4: language set by hand to "Czech" -- the extraction pattern missed "content in Czech associated with ..." (checked on the page).
+Apr|1|YT:13|Argentina|Spanish
+Apr|2|YT:110|Chile|Spanish
+Apr|3|BLOG:2|China|English and Chinese
+Apr|4|DOMAIN:1|the Czech Republic|Czech
+Apr|5|YT:105|Hungary|Hungarian
+Apr|6|YT:236|India|English, Hindi, and Punjabi
+Apr|7|YT:992|India|Hindi and Marathi
+Apr|8|YT:34|India|English, Hindi, and Punjabi
+Apr|9|YT:108|India|English and Tamil
+Apr|10|YT:49|India|Punjabi
+Apr|11|YT:1|Iran|English and French
+Apr|12|YT:1|Iran|French
+Apr|13|YT:2|Russia|Armenian
+Apr|14|YT:28|Russia|Hungarian
+Apr|15|DOMAIN:1|Russia|Portuguese
+Apr|16|YT:54|Spain|Spanish
+Apr|17|YT:43|Venezuela|English and Spanish
+Apr|18|YT:132|Azerbaijan|Azerbaijani
+Apr|19|YT:1763|the People’s Republic of China (PRC)|Chinese and English
+Apr|20|YT:505|Russia|Russian
+Apr|21|YT:23|Russia|Russian
+Apr|22|YT:49|NONE|English and Zulu
+Apr|23|YT:31|NONE|Ukrainian
+Apr|24|YT:44|NONE|Arabic
+Apr|25|YT:20|NONE|Japanese
+Apr|26|YT:70|NONE|Japanese
+Apr|27|YT:93|NONE|Indonesian and Malay
+Apr|28|YT:22|NONE|Korean
+Apr|29|YT:60|NONE|Indonesian
+Apr|30|YT:78|NONE|Indonesian
+Apr|31|YT:50|NONE|English and Urdu
+Apr|32|YT:34|NONE|Indonesian
+Apr|33|YT:30|NONE|Belarusian
+Apr|34|YT:27|NONE|Tagalog
+May|1|YT:47|Brazil|Portuguese
+May|2|DOMAIN:16|Bulgaria|Bulgarian
+May|3|DOMAIN:22|China|English, Chinese, and German
+May|4|YT:12|China|NOT_STATED
+May|5|YT:41|Ghana|English
+May|6|YT:34|India|Tamil
+May|7|YT:54|India|English and Tamil
+May|8|YT:80|India|English, Hindi, and Punjabi
+May|9|YT:4|Iran|English
+May|10|DOMAIN:2|Iran|English and Turkish
+May|11|YT:1|Iran|Persian
+May|12|DOMAIN:1|Romania|Romanian
+May|13|YT:53|Russia|Russian
+May|14|YT:53|Russia|Armenian, English, Kazakh, Romanian, Russian, Polish, and Ukrainian
+May|15|YT:34|Russia|Armenian, English, Romanian, and Russian
+May|16|YT:12|Russia|Russian
+May|17|YT:11|Russia|English and Russian
+May|18|YT:7|Russia|English, French, and Arabic
+May|19|YT:6|Russia|Armenian and Spanish
+May|20|YT:2|Russia|English and French
+May|21|YT:2|Russia|English and French
+May|22|DOMAIN:2|NONE|Hungarian
+May|23|YT:150;ADS:1|Pakistan|English and Urdu
+May|24|YT:8|Serbia|English
+May|25|YT:31|the United Kingdom|English
+May|26|YT:157|the United States|English
+May|27|YT:27|NONE|Ukrainian
+May|28|YT:818|Azerbaijan|Azerbaijani
+May|29|YT:5090|the PRC|Chinese and English
+May|30|YT:224|Russia|Russian
+May|31|YT:5|Russia|Russian
+May|32|YT:36|NONE|Ukrainian
+May|33|YT:53|NONE|Korean
+May|34|YT:43|NONE|Korean
+May|35|YT:12|NONE|Indonesian
+May|36|YT:11|NONE|Ukrainian
+May|37|YT:19|NONE|Polish
+May|38|YT:63|NONE|Indonesian
+May|39|YT:21|NONE|English and Khmer
+May|40|YT:15|NONE|English and Filipino
+May|41|YT:18|NONE|Bangla
+May|42|YT:38|NONE|Spanish
+May|43|YT:37|NONE|Korean
+May|44|YT:68|NONE|Urdu
+May|45|YT:21|NONE|Korean
+May|46|YT:17|NONE|Indonesian
+May|47|YT:20|NONE|Korean
+May|48|YT:123|NONE|Indonesian
+May|49|YT:142|NONE|Korean
+May|50|YT:36|NONE|Polish
+May|51|YT:310|NONE|Ukrainian
+May|52|YT:39|NONE|German
+May|53|YT:44|NONE|Thai
+May|54|YT:77|NONE|English and Khmer
+May|55|YT:21|NONE|French
+May|56|YT:51|NONE|Korean
+May|57|YT:78|NONE|Indonesian
+May|58|YT:29|NONE|Bangla and English
+May|59|YT:16|NONE|Polish
+May|60|YT:17|NONE|Bengali
+Jun|1|YT:123|Armenia|Armenian
+Jun|2|YT:25|Azerbaijan|Azerbaijani, English, and German
+Jun|3|YT:12|Belarus|Polish and Russian
+Jun|4|YT:14|Canada|English
+Jun|5|YT:1|China|English and Chinese
+Jun|6|YT:45|Denmark|English
+Jun|7|YT:10|NONE|French
+Jun|8|YT:35|Hong Kong|Cantonese and English
+Jun|9|YT:52|India|English and Tamil
+Jun|10|YT:36|India|English, Hindi, and Punjabi
+Jun|11|YT:103|India|English, Hindi, and Punjabi
+Jun|12|YT:302|NONE|Indonesian
+Jun|13|YT:2|Iran|Azerbaijani, Dari, and Farsi
+Jun|14|ADS:2;BLOG:2;YT:2|Iran|English and Hindi
+Jun|15|YT:2|Iran|Azerbaijani, Dari, and Farsi
+Jun|16|YT:22|NONE|Korean
+Jun|17|YT:13|NONE|Korean
+Jun|18|YT:74|Hungary|Hungarian
+Jun|19|YT:19|Russia|Armenian
+Jun|20|YT:13|Russia|Armenian, English, Ukrainian, and Russian
+Jun|21|YT:6|Russia|Armenian, Russian, and Spanish
+Jun|22|YT:3|Russia|Portuguese
+Jun|23|YT:2|Russia|French and German
+Jun|24|YT:1|Russia|Romanian
+Jun|25|YT:1|Russia|Spanish
+Jun|26|YT:1|Russia|Armenian, Russian, and Spanish
+Jun|27|YT:1|Russia|Moldovan
+Jun|28|YT:8|Russia|English, German, Russian, and Spanish
+Jun|29|YT:46|the United States|English
+Jun|30|YT:74|the United States|English
+Jun|31|YT:34|NONE|Spanish
+Jun|32|YT:34|NONE|Spanish
+Jun|33|YT:6|Azerbaijan|Azerbaijani
+Jun|34|YT:2320|the PRC|Chinese and English
+Jun|35|YT:598|Russia|Russian
+Jun|36|YT:463|Russia|Russian
+Jun|37|YT:22|NONE|Spanish
+Jun|38|YT:25|NONE|English
+Jun|39|YT:52|NONE|Indonesian
+Jun|40|YT:28|NONE|Spanish
+Jun|41|YT:25|NONE|Thai
+Jun|42|YT:45|NONE|Japanese
+Jun|43|YT:25|NONE|Korean
+Jun|44|YT:21|NONE|Bengali
+Jun|45|YT:26|NONE|Thai
+Jun|46|YT:22|NONE|Japanese
+Jun|47|YT:21|NONE|Khmer
+Jun|48|YT:15|NONE|Uzbek
+Jun|49|YT:22|NONE|Chinese
+Jun|50|YT:24|NONE|Turkish
+Jun|51|YT:28|NONE|Spanish
+Jun|52|YT:71|NONE|Indonesian
+Jun|53|YT:45|NONE|Indonesian
+Jun|54|YT:25|NONE|Spanish
+Jun|55|YT:30|NONE|Japanese
+Jun|56|YT:17|NONE|Indonesian
+Jun|57|YT:23|NONE|Khmer
+Jun|58|YT:35|NONE|Turkish
+Jun|59|YT:23|NONE|Italian
+Jun|60|YT:24|NONE|English and Japanese
+Jun|61|YT:15|NONE|Japanese
+Jun|62|YT:37|NONE|Indonesian
+Jun|63|YT:12|NONE|Indonesian
+Jun|64|YT:18|NONE|Armenian

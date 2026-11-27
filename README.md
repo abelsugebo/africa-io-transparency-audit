@@ -18,6 +18,7 @@ Author: Abel W. Sugebo, Inform Africa. Pilot dataset v0.1, 27 November 2026.
 data/raw/        primary-source snapshots and transcriptions (Google bulletins; Meta GitHub indicators at a recorded commit)
 data/processed/  aiota_entries.csv (265 coded records), independent_evidence.csv (12 items)
 docs/            CODEBOOK.md (definitions, rules, limitations), SOURCES.md
+verification/    live-page extractions of the Google bulletins and the comparison script
 scripts/         build_dataset.py, analyze.py
 outputs/         summary_stats.md/.json, disclosure_quality_matrix.csv, figures/
 AIOTA_pilot_dataset.xlsx  the same data as a workbook
@@ -34,7 +35,7 @@ python scripts/build_workbook.py  # AIOTA_pilot_dataset.xlsx (formulas compute w
 
 ## Before publication
 
-- Spot-check Google rows against the live bulletins and archive both pages (see CODEBOOK section 7).
+- Done 27 Nov 2026: all 251 Google rows verified against the live bulletins; Q1-Q3 bulletins archived (see `verification/` and SOURCES.md).
 - Read the primary reports for evidence items marked `secondary_citation_only` or `landing_page_only`.
 - Add HaqCheck/Inform Africa, PesaCheck and Africa Check cases that can be cited publicly.
 - Make this repository public before the article is submitted.

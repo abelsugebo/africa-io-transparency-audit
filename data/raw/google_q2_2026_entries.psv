@@ -1,6 +1,8 @@
 # Google Influence Operations Bulletin Q2 2026
 # Source: https://blog.google/security/influence-operations-bulletin-q2-2026/
 # Published: 2026-07-31 (page states content "last updated on June 30, 2026") -> inside the July 1 - Nov 26, 2026 publication window
+# Archived: https://web.archive.org/web/20261127233725/https://blog.google/security/influence-operations-bulletin-q2-2026/
+# Verified 2026-11-27 against the live page: every entry matches on asset counts, linked-to country and languages (verification/).
 # Transcribed 2026-11-27 via web fetch. Two extraction passes agreed on the 158-entry total and all Africa-related entries.
 # Format: month|entry_no|assets|linked_to|languages|description   (codes as in the Q3 file)
 Apr|1|YT:13|Argentina|Spanish|Supports a Colombian 2026 presidential candidate

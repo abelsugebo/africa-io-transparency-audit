@@ -1,0 +1,94 @@
+# Extracted 2026-11-27 from the live page with in-browser JavaScript (month, entry no., assets, linked-to, languages).
+Jul|1|YT:560|Azerbaijan|Azerbaijani
+Jul|2|YT:6103|the People’s Republic of China (PRC)|Chinese and English
+Jul|3|YT:89;BLOG:1|China|NOT_STATED
+Jul|4|YT:6;BLOG:11|China|NOT_STATED
+Jul|5|YT:545|India|Marathi
+Jul|6|YT:6888|Indonesia|Bahasa
+Jul|7|YT:17|NONE|English, Indonesian, Portuguese, Russian, and Telugu
+Jul|8|YT:1|Iran|Farsi, Azerbaijani, and Dari
+Jul|9|YT:89|Japan|Japanese
+Jul|10|YT:112|Pakistan|English and Urdu
+Jul|11|YT:4|Iran|English
+Jul|12|YT:39|Serbia|Serbian
+Jul|13|YT:899|Russia|Russian
+Jul|14|YT:106|Russia|Romanian and Russian
+Jul|15|YT:60|Russia|Russian
+Jul|16|DOMAIN:1|Russia|Russian
+Jul|17|YT:310|NONE|Ukrainian
+Jul|18|YT:27|NONE|Ukrainian
+Jul|19|YT:115|NONE|Filipino
+Jul|20|YT:37|NONE|Japanese
+Jul|21|YT:21|NONE|French
+Jul|22|YT:18|NONE|Spanish
+Jul|23|YT:18|NONE|French
+Aug|1|YT:975|Azerbaijan|Azerbaijani
+Aug|2|YT:14|Canada|English
+Aug|3|YT:3406|the PRC|Chinese and English
+Aug|4|YT:3;ADS:1|China|Chinese and English
+Aug|5|YT:121|France|French
+Aug|6|YT:341|India|Marathi
+Aug|7|YT:29|Iran|Azerbaijani, Russian, and Turkish
+Aug|8|YT:4|Iran|English
+Aug|9|YT:1|Iran|Arabic and English
+Aug|10|YT:1|Iran|Japanese
+Aug|11|YT:3|Iran|English and Persian
+Aug|12|ADS:1;BLOG:2|Iran|English
+Aug|13|YT:8;DOMAIN:6|Israel|English
+Aug|14|ADS:1|Israel|NOT_STATED
+Aug|15|YT:26|Pakistan|English and Urdu
+Aug|16|YT:10134|Indonesia|Bahasa
+Aug|17|DOMAIN:2|Morocco|NOT_STATED
+Aug|18|DOMAIN:1|Morocco|NOT_STATED
+Aug|19|YT:34;BLOG:1;DOMAIN:84|Pakistan|Arabic, Danish, English, French, German, Italian, Japanese, Norwegian, and Swedish
+Aug|20|YT:21|Pakistan|English
+Aug|21|YT:621|Russia|Russian
+Aug|22|YT:72|Russia|Russian
+Aug|23|YT:46|Russia|Armenian, English, French, Polish, Romanian, Russian, and Ukrainian
+Aug|24|DOMAIN:36|Russia|German
+Aug|25|YT:32|Russia|Armenian, Polish, Romanian, Russian, and Ukrainian
+Aug|26|YT:25;DOMAIN:2|Russia|English
+Aug|27|YT:11|Russia|Romanian and Russian
+Aug|28|YT:6|Russia|Russian
+Aug|29|YT:4;ADS:1|Russia|English and Russian
+Aug|30|YT:2|Russia|Portuguese
+Aug|31|YT:1|Russia|Russian
+Aug|32|YT:1|Russia|German
+Aug|33|YT:25;DOMAIN:2|Switzerland|Azerbaijani, English, and German
+Aug|34|YT:74;BLOG:1|the United States|English
+Aug|35|YT:164|Taiwan|Chinese
+Aug|36|BLOG:1|NONE|English
+Aug|37|YT:75|NONE|French
+Aug|38|YT:69|NONE|German
+Aug|39|YT:57|NONE|Polish
+Aug|40|YT:39|NONE|French and Lingala
+Aug|41|YT:30|NONE|Ukrainian
+Aug|42|YT:20|NONE|Spanish
+Aug|43|YT:12|NONE|French
+Aug|44|YT:10|NONE|Japanese
+Aug|45|YT:22|NONE|Japanese
+Sep|1|YT:216|Azerbaijan|Azerbaijani
+Sep|2|YT:4963|the PRC|Chinese and English
+Sep|3|YT:8;DOMAIN:1|China|English
+Sep|4|PLAY:1|China|Chinese
+Sep|5|YT:21|France|French
+Sep|6|YT:267|India|Marathi
+Sep|7|YT:33|India|English, Hindi, and Punjabi
+Sep|8|YT:31|India|English and Hindi
+Sep|9|YT:31|India|English and Hindi
+Sep|10|YT:2350|Indonesia|Bahasa
+Sep|11|YT:4|Iran|Hebrew
+Sep|12|YT:3|Iran|Arabic, English, and Persian
+Sep|13|DOMAIN:1|Iran|English
+Sep|14|YT:3|Israel|English, Italian, and Spanish
+Sep|15|YT:183|Pakistan|English and Urdu
+Sep|16|YT:409|Russia|Russian
+Sep|17|YT:8|Russia|German and Russian
+Sep|18|YT:5|Russia|English, French, and Romanian
+Sep|19|YT:5|Russia|Romanian and Russian
+Sep|20|YT:4|Russia|Arabic and French
+Sep|21|YT:3|Russia|Ukrainian and Russian
+Sep|22|YT:1|Russia|Turkish
+Sep|23|YT:180|the United States|English
+Sep|24|YT:64|China|Chinese and English
+Sep|25|YT:20|the United States|English

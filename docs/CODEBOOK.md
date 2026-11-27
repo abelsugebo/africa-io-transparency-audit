@@ -76,7 +76,7 @@ Google bulletins describe what content says, not who it targets. A Google entry 
 | ai_involvement | Company-stated use of generative AI. Meta: report-level statement that every CIB network in the report used some form of generative AI |
 | public_indicators_count | Number of indicators of compromise (IOCs) in the public indicator file; OpenAI/Anthropic: description of named assets |
 | africa_facing_indicators | Number of published IOCs that relate to the African-facing part of the operation (manual assessment of the IOC values) |
-| detection_source | How the company says it found the operation |
+| detection_source | How the company says it found the operation. Google: credited outside leads only (four Q3 entries: Anthropic, Amnesty International, Meta twice; none Africa-related) |
 | local_partner_credited | Whether an African researcher or organisation is credited |
 | disarm_techniques | Analyst mapping to DISARM Red Framework techniques, supported by the company's own description only. Pilot mapping is provisional and should be checked against the current DISARM release before publication |
 | local_corroboration | Link to `independent_evidence.csv` (see section 5) |
@@ -106,7 +106,7 @@ Google bulletins describe what content says, not who it targets. A Google entry 
 
 ## 7. Known limitations
 
-1. Google bulletin entries were transcribed through a web-fetch tool (the bulletin pages could not be downloaded directly). Totals and all Africa-related entries were confirmed in two independent passes. Spot-check the remaining rows against the live pages and archive them (Wayback Machine) before publication.
+1. Google bulletin entries were first transcribed through a web-fetch tool, then verified on 27 Nov 2026 against the live pages in a browser: all 251 entries match on asset counts, linked-to country and content languages, and the eight African entries match word for word (`verification/compare_google_transcriptions.py`). The Q1, Q2 and Q3 bulletins are archived on the Wayback Machine (links in SOURCES.md). Descriptions of non-African entries are condensed paraphrases.
 2. The Meta Adversarial Threat Report PDF was read from a third-party mirror; network summaries were taken from Meta's own GitHub repository, which reproduces the report text.
 3. Small numbers: 8 African Google entries, 4 African Meta networks, 3 OpenAI cases. Treat percentages as pilot signals.
 4. Disclosure is not enforcement. Absence of an African entry shows what a company published, not what it detected or removed.
