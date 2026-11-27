@@ -1,0 +1,138 @@
+{
+  "visibility": [
+    {
+      "platform": "Google",
+      "entries": 251,
+      "ssa_entries": 8,
+      "uncertain_entries": 0,
+      "ssa_share_pct": 3.2
+    },
+    {
+      "platform": "Meta",
+      "entries": 10,
+      "ssa_entries": 4,
+      "uncertain_entries": 1,
+      "ssa_share_pct": 40.0
+    },
+    {
+      "platform": "OpenAI",
+      "entries": 3,
+      "ssa_entries": 0,
+      "uncertain_entries": 0,
+      "ssa_share_pct": 0.0
+    }
+  ],
+  "google_youtube_channels": {
+    "total": 59939,
+    "ssa": 281,
+    "ssa_share_pct": 0.47
+  },
+  "google_by_bulletin": [
+    {
+      "bulletin": "Q2 2026 (pub. 2026-07-31)",
+      "entries": 158,
+      "ssa_entries": 5,
+      "ssa_origin_named": 1,
+      "other_origin_named": 79,
+      "other_entries": 153
+    },
+    {
+      "bulletin": "Q3 2026 (pub. 2026-10-30)",
+      "entries": 93,
+      "ssa_entries": 3,
+      "ssa_origin_named": 0,
+      "other_origin_named": 75,
+      "other_entries": 90
+    }
+  ],
+  "google_attribution": {
+    "ssa_named": 1,
+    "ssa_total": 8,
+    "ssa_pct": 12.5,
+    "other_named": 154,
+    "other_total": 243,
+    "other_pct": 63.4,
+    "fisher_exact_p_two_sided": 0.0057,
+    "caveat": "n=8 African entries; treat as a pilot signal, not a settled pattern",
+    "q1_context": "Q1 2026 bulletin (outside window): all 5 Africa-related entries named an origin; 77 of 86 other entries did"
+  },
+  "google_languages": {
+    "entries_with_language": 245,
+    "entries": 251,
+    "african_languages_named": [
+      "Lingala",
+      "Zulu"
+    ]
+  },
+  "meta_indicators": {
+    "ssa_networks": 4,
+    "ssa_networks_with_any_ioc": 3,
+    "ssa_networks_with_africa_facing_ioc": 1,
+    "iocs_published_for_ssa_networks": 17,
+    "africa_facing_iocs": 7,
+    "largest_ssa_network_by_page_followers": "France and Spain-based network: ~184,200 Page followers, $21,400 ad spend, 0 IOCs",
+    "languages_stated_in_any_meta_summary": 0
+  },
+  "meta_unnamed_african_targets": "Doppelganger/ANO Dialog campaign lists 'several African nations' without naming them (coded uncertain)",
+  "independent_evidence": {
+    "no_corresponding_disclosure": 4,
+    "possible_overlap_unconfirmed": 3,
+    "different_actor": 1,
+    "linked_pre_window": 1,
+    "partial_thematic": 1,
+    "to_code": 1,
+    "context_only": 1
+  },
+  "independent_evidence_n": 12,
+  "disclosure_quality_matrix": [
+    {
+      "dimension": "Origin country named",
+      "Google: African entries": "1/8",
+      "Google: all other entries": "154/243",
+      "Meta: African networks": "4/4",
+      "Meta: all other networks": "6/6"
+    },
+    {
+      "dimension": "Target audience stated",
+      "Google: African entries": "0/8",
+      "Google: all other entries": "0/243",
+      "Meta: African networks": "4/4",
+      "Meta: all other networks": "6/6"
+    },
+    {
+      "dimension": "Content language stated",
+      "Google: African entries": "8/8",
+      "Google: all other entries": "237/243",
+      "Meta: African networks": "0/4",
+      "Meta: all other networks": "0/6"
+    },
+    {
+      "dimension": "Tactics described",
+      "Google: African entries": "0/8",
+      "Google: all other entries": "0/243",
+      "Meta: African networks": "4/4",
+      "Meta: all other networks": "6/6"
+    },
+    {
+      "dimension": "Reach or audience size given",
+      "Google: African entries": "0/8",
+      "Google: all other entries": "0/243",
+      "Meta: African networks": "4/4",
+      "Meta: all other networks": "6/6"
+    },
+    {
+      "dimension": "Indicators (IOCs) published",
+      "Google: African entries": "0/8",
+      "Google: all other entries": "0/243",
+      "Meta: African networks": "3/4",
+      "Meta: all other networks": "5/6"
+    },
+    {
+      "dimension": "IOCs cover the African-facing assets",
+      "Google: African entries": "0/8",
+      "Google: all other entries": "n/a",
+      "Meta: African networks": "1/4",
+      "Meta: all other networks": "n/a"
+    }
+  ]
+}

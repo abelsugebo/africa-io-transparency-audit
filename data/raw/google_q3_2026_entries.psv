@@ -1,0 +1,100 @@
+# Google Influence Operations Bulletin Q3 2026
+# Source: https://blog.google/security/influence-operations-bulletin-q3-2026/
+# Published: 2026-10-30 (page states "last updated on October 30, 2026")
+# Transcribed 2026-11-27 via web fetch; two independent extraction passes agreed on all Africa-related entries and the 93-entry total.
+# Format: month|entry_no|assets|linked_to|languages|description
+# assets codes: YT=YouTube channels, BLOG=Blogger blogs, ADS=Ads accounts, DOMAIN=domains blocked from Google News/Discover, PLAY=Play developer accounts
+# linked_to = NONE where the entry does not say "linked to <country>"; languages = NOT_STATED where the entry names none
+Jul|1|YT:560|Azerbaijan|Azerbaijani|Pro-Azerbaijan; critical of Armenia and Azerbaijani government critics
+Jul|2|YT:6103|PRC|Chinese, English|China and US foreign affairs
+Jul|3|YT:89;BLOG:1|China|NOT_STATED|Pro-China; critical of the US
+Jul|4|YT:6;BLOG:11|China|NOT_STATED|Pro-China; critical of the US
+Jul|5|YT:545|India|Marathi|Supports an Indian political party
+Jul|6|YT:6888|Indonesia|Bahasa|Supports the Indonesian government and administration
+Jul|7|YT:17|NONE|English, Indonesian, Portuguese, Russian, Telugu|Supports the Indonesian government
+Jul|8|YT:1|Iran|Farsi, Azerbaijani, Dari|Pro-Iran; critical of Israel and the US
+Jul|9|YT:89|Japan|Japanese|Pro-Ukraine; critical of Iran, Russia, and Japanese political figures
+Jul|10|YT:112|Pakistan|English, Urdu|Supports the Pakistani military
+Jul|11|YT:4|Iran|English|Pro-Iran; critical of Israel and the US
+Jul|12|YT:39|Serbia|Serbian|Supports the Serbian government
+Jul|13|YT:899|Russia|Russian|Pro-Russia; critical of Ukraine, NATO, and the West [linked to a Russian consulting firm]
+Jul|14|YT:106|Russia|Romanian, Russian|Critical of Moldova's government; supports its pro-Russian opposition
+Jul|15|YT:60|Russia|Russian|Supports the Russian government; critical of Ukraine
+Jul|16|DOMAIN:1|Russia|Russian|Pro-Russia; critical of Ukraine
+Jul|17|YT:310|NONE|Ukrainian|Pro-Ukraine
+Jul|18|YT:27|NONE|Ukrainian|Pro-Ukraine
+Jul|19|YT:115|NONE|Filipino|Supports the Philippine government
+Jul|20|YT:37|NONE|Japanese|Critical of a Japanese political party
+Jul|21|YT:21|NONE|French|Supportive of the Republic of Congo government
+Jul|22|YT:18|NONE|Spanish|Critical of Colombia's government
+Jul|23|YT:18|NONE|French|Critical of the French government
+Aug|1|YT:975|Azerbaijan|Azerbaijani|Pro-Azerbaijan; critical of Armenia and Azerbaijani government critics
+Aug|2|YT:14|Canada|English|Pro-Canada; critical of the UK
+Aug|3|YT:3406|PRC|Chinese, English|China and US foreign affairs
+Aug|4|YT:3;ADS:1|China|Chinese, English|Pro-China; critical of the US and the West
+Aug|5|YT:121|France|French|Pro-Israel; critical of Iran
+Aug|6|YT:341|India|Marathi|Supports one Indian political party; critical of others
+Aug|7|YT:29|Iran|Azerbaijani, Russian, Turkish|Pro-Iran; critical of Azerbaijan and Israel
+Aug|8|YT:4|Iran|English|Pro-Iran; critical of the West
+Aug|9|YT:1|Iran|Arabic, English|Pro-Palestine; critical of Israel
+Aug|10|YT:1|Iran|Japanese|Pro-Iran; critical of the US
+Aug|11|YT:3|Iran|English, Persian|Pro-Iran and Palestine; critical of Israel and the US
+Aug|12|ADS:1;BLOG:2|Iran|English|Pro-Iran and Pakistan; critical of Israel, the US, and the West
+Aug|13|YT:8;DOMAIN:6|Israel|English|Pro-Israel; critical of Iran and Palestine
+Aug|14|ADS:1|Israel|NOT_STATED|Pro-Israel and Russia; critical of France, Serbia, and the US
+Aug|15|YT:26|Pakistan|English, Urdu|Supports the Pakistani military
+Aug|16|YT:10134|Indonesia|Bahasa|Supports the government; critical of its critics
+Aug|17|DOMAIN:2|Morocco|NOT_STATED|Pro-Moroccan government; critical of Algeria
+Aug|18|DOMAIN:1|Morocco|NOT_STATED|Pro-Moroccan government; critical of Algerian and Moroccan dissidents
+Aug|19|YT:34;BLOG:1;DOMAIN:84|Pakistan|Arabic, Danish, English, French, German, Italian, Japanese, Norwegian, Swedish|Pro-Palestine; critical of Iran and the UAE
+Aug|20|YT:21|Pakistan|English|Critical of US politicians
+Aug|21|YT:621|Russia|Russian|Pro-Russia; critical of Ukraine, NATO, and the West [linked to a Russian consulting firm]
+Aug|22|YT:72|Russia|Russian|Pro-Russia
+Aug|23|YT:46|Russia|Armenian, English, French, Polish, Romanian, Russian, Ukrainian|Pro-Russia; critical of the EU, Ukraine, and the West
+Aug|24|DOMAIN:36|Russia|German|Pro-Russia
+Aug|25|YT:32|Russia|Armenian, Polish, Romanian, Russian, Ukrainian|Pro-Russia; critical of Armenia, Ukraine, and the US
+Aug|26|YT:25;DOMAIN:2|Russia|English|Pro-Russia; critical of the EU and Ukraine
+Aug|27|YT:11|Russia|Romanian, Russian|Supports Moldova's pro-Russian opposition; critical of its government
+Aug|28|YT:6|Russia|Russian|Supports Russia and a Georgian party; critical of another Georgian party and Ukraine
+Aug|29|YT:4;ADS:1|Russia|English, Russian|Pro-Russia and Iran; critical of the EU, Ukraine, and the US
+Aug|30|YT:2|Russia|Portuguese|Critical of the US
+Aug|31|YT:1|Russia|Russian|Pro-Russia; critical of Ukraine and the West
+Aug|32|YT:1|Russia|German|Supports a German political party
+Aug|33|YT:25;DOMAIN:2|Switzerland|Azerbaijani, English, German|Critical of Azerbaijani political exiles
+Aug|34|YT:74;BLOG:1|United States|English|Critical of a US political party and the federal government
+Aug|35|YT:164|Taiwan|Chinese|Pro-China; critical of Taiwan
+Aug|36|BLOG:1|NONE|English|Pro-China
+Aug|37|YT:75|NONE|French|Supportive of the Benin government
+Aug|38|YT:69|NONE|German|Supports a German political party
+Aug|39|YT:57|NONE|Polish|Critical of the Polish government
+Aug|40|YT:39|NONE|French, Lingala|Supportive of the Republic of Congo government
+Aug|41|YT:30|NONE|Ukrainian|Critical of the Ukrainian government
+Aug|42|YT:20|NONE|Spanish|Critical of the Chilean government
+Aug|43|YT:12|NONE|French|Supports the French government
+Aug|44|YT:10|NONE|Japanese|Critical of a Japanese political party
+Aug|45|YT:22|NONE|Japanese|Critical of the Japanese government and a political party
+Sep|1|YT:216|Azerbaijan|Azerbaijani|Pro-Azerbaijan; critical of Armenia and Azerbaijani government critics
+Sep|2|YT:4963|PRC|Chinese, English|China and US foreign affairs
+Sep|3|YT:8;DOMAIN:1|China|English|Critical of the US
+Sep|4|PLAY:1|China|Chinese|Pro-China; critical of the US and Taiwan
+Sep|5|YT:21|France|French|Critical of a French political party
+Sep|6|YT:267|India|Marathi|Supports an Indian political party
+Sep|7|YT:33|India|English, Hindi, Punjabi|Supports Indian political figures
+Sep|8|YT:31|India|English, Hindi|Supports an Indian political party
+Sep|9|YT:31|India|English, Hindi|Supports India's government and one party; critical of another party and its leaders
+Sep|10|YT:2350|Indonesia|Bahasa|Supports the Indonesian government and administration
+Sep|11|YT:4|Iran|Hebrew|Critical of the Israeli government
+Sep|12|YT:3|Iran|Arabic, English, Persian|Pro-Palestine; critical of the West
+Sep|13|DOMAIN:1|Iran|English|Critical of military action against Iran
+Sep|14|YT:3|Israel|English, Italian, Spanish|Pro-Israel; critical of the Spanish government, Palestine, Qatar, and Islam
+Sep|15|YT:183|Pakistan|English, Urdu|Supports the Pakistani military
+Sep|16|YT:409|Russia|Russian|Pro-Russia; critical of Ukraine, NATO, and the West [linked to a Russian consulting firm]
+Sep|17|YT:8|Russia|German, Russian|Pro-Russia; critical of the German government
+Sep|18|YT:5|Russia|English, French, Romanian|Pro-Russia; critical of France, Ukraine, the US, and Moldova's government
+Sep|19|YT:5|Russia|Romanian, Russian|Supports Moldova's pro-Russian opposition; critical of its government
+Sep|20|YT:4|Russia|Arabic, French|Critical of France and Tunisia
+Sep|21|YT:3|Russia|Ukrainian, Russian|Pro-Russia; critical of Ukraine
+Sep|22|YT:1|Russia|Turkish|Pro-Russia and Iran; critical of the US, EU, and Israel
+Sep|23|YT:180|United States|English|Critical of a US political party
+Sep|24|YT:64|China|Chinese, English|Critical of the Chinese government
+Sep|25|YT:20|United States|English|Critical of a US political party

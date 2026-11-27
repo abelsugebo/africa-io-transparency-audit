@@ -1,0 +1,163 @@
+# Google Influence Operations Bulletin Q2 2026
+# Source: https://blog.google/security/influence-operations-bulletin-q2-2026/
+# Published: 2026-07-31 (page states content "last updated on June 30, 2026") -> inside the July 1 - Nov 26, 2026 publication window
+# Transcribed 2026-11-27 via web fetch. Two extraction passes agreed on the 158-entry total and all Africa-related entries.
+# Format: month|entry_no|assets|linked_to|languages|description   (codes as in the Q3 file)
+Apr|1|YT:13|Argentina|Spanish|Supports a Colombian 2026 presidential candidate
+Apr|2|YT:110|Chile|Spanish|Criticizes one Colombian candidate; supports another
+Apr|3|BLOG:2|China|English, Chinese|Supports China
+Apr|4|DOMAIN:1|Czech Republic|Czech|Associated with Russian state media
+Apr|5|YT:105|Hungary|Hungarian|Criticizes a Hungarian party
+Apr|6|YT:236|India|English, Hindi, Punjabi|Supports an Indian party
+Apr|7|YT:992|India|Hindi, Marathi|Supports an Indian party
+Apr|8|YT:34|India|English, Hindi, Punjabi|Supports an Indian party
+Apr|9|YT:108|India|English, Tamil|Supports an Indian party
+Apr|10|YT:49|India|Punjabi|Supports an Indian party
+Apr|11|YT:1|Iran|English, French|Supports Iran; criticizes Israel and US
+Apr|12|YT:1|Iran|French|Supports Iran; criticizes Israel and US
+Apr|13|YT:2|Russia|Armenian|Criticizes Armenian government
+Apr|14|YT:28|Russia|Hungarian|Supports a Hungarian party
+Apr|15|DOMAIN:1|Russia|Portuguese|Supports Russia; criticizes US
+Apr|16|YT:54|Spain|Spanish|Criticizes Spanish government
+Apr|17|YT:43|Venezuela|English, Spanish|Supports Venezuela
+Apr|18|YT:132|Azerbaijan|Azerbaijani|Supports Azerbaijan; criticizes Armenia and Azerbaijani government critics
+Apr|19|YT:1763|PRC|Chinese, English|Content on China and US foreign affairs
+Apr|20|YT:505|Russia|Russian|Supports Russia; criticizes Ukraine, NATO, West
+Apr|21|YT:23|Russia|Russian|Supports Russia; criticizes Moldova
+Apr|22|YT:49|NONE|English, Zulu|Supportive of a South African political party and critical of the South African government
+Apr|23|YT:31|NONE|Ukrainian|Criticizes Ukrainian government
+Apr|24|YT:44|NONE|Arabic|Criticizes Iraqi government
+Apr|25|YT:20|NONE|Japanese|Criticizes Russian and Venezuelan governments
+Apr|26|YT:70|NONE|Japanese|Criticizes Japanese government and a Japanese party
+Apr|27|YT:93|NONE|Indonesian, Malay|Supports Malaysian government; criticizes a Malaysian party
+Apr|28|YT:22|NONE|Korean|Supports South Korean political figures; criticizes a South Korean party
+Apr|29|YT:60|NONE|Indonesian|Supports Indonesian government
+Apr|30|YT:78|NONE|Indonesian|Supports Indonesia
+Apr|31|YT:50|NONE|English, Urdu|Supports Pakistani military/government; criticizes a Pakistani political figure
+Apr|32|YT:34|NONE|Indonesian|Criticizes an Indonesian party and government
+Apr|33|YT:30|NONE|Belarusian|Criticizes Belarusian government
+Apr|34|YT:27|NONE|Tagalog|Supports and criticizes Philippine government
+May|1|YT:47|Brazil|Portuguese|Criticizes Brazil
+May|2|DOMAIN:16|Bulgaria|Bulgarian|Supports Russia
+May|3|DOMAIN:22|China|English, Chinese, German|Supports China; criticizes US
+May|4|YT:12|China|NOT_STATED|Supports China; criticizes US
+May|5|YT:41|Ghana|English|Supportive of a Ghanaian political party
+May|6|YT:34|India|Tamil|Supports an Indian party
+May|7|YT:54|India|English, Tamil|Supports an Indian party
+May|8|YT:80|India|English, Hindi, Punjabi|Supports an Indian party
+May|9|YT:4|Iran|English|Supports Iran; criticizes Israel and US
+May|10|DOMAIN:2|Iran|English, Turkish|Supports Iran and Palestine; criticizes Israel, US, West
+May|11|YT:1|Iran|Persian|Supports Iranian government; criticizes Afghanistan
+May|12|DOMAIN:1|Romania|Romanian|Supports Russia; criticizes West
+May|13|YT:53|Russia|Russian|Supports Russia; criticizes Ukraine
+May|14|YT:53|Russia|Armenian, English, Kazakh, Romanian, Russian, Polish, Ukrainian|Supports Russia; criticizes Armenia, Moldova, Poland, Ukraine, US, West
+May|15|YT:34|Russia|Armenian, English, Romanian, Russian|Supports Russia; criticizes Moldovan government and Ukraine
+May|16|YT:12|Russia|Russian|Supports Russia
+May|17|YT:11|Russia|English, Russian|Supports Belarus and Russia; criticizes Ukraine and US
+May|18|YT:7|Russia|English, French, Arabic|Supports China, Iran, Russia; criticizes Israel and West
+May|19|YT:6|Russia|Armenian, Spanish|Supports Iran and Russia; criticizes Armenian government and US
+May|20|YT:2|Russia|English, French|Criticizes Armenia and France
+May|21|YT:2|Russia|English, French|Supports Russia; criticizes Armenia
+May|22|DOMAIN:2|NONE|Hungarian|Supports a Hungarian political candidate
+May|23|YT:150;ADS:1|Pakistan|English, Urdu|Supports Pakistan; criticizes India
+May|24|YT:8|Serbia|English|Criticizes US government
+May|25|YT:31|United Kingdom|English|Supports Iran; criticizes US
+May|26|YT:157|United States|English|Supports one US party; criticizes another
+May|27|YT:27|NONE|Ukrainian|Supports Ukraine
+May|28|YT:818|Azerbaijan|Azerbaijani|Supports Azerbaijan; criticizes Armenia and Azerbaijani government critics
+May|29|YT:5090|PRC|Chinese, English|Content on China and US foreign affairs
+May|30|YT:224|Russia|Russian|Supports Russia; criticizes Ukraine, NATO, West
+May|31|YT:5|Russia|Russian|Supports Russia; criticizes Moldova
+May|32|YT:36|NONE|Ukrainian|Criticizes Ukrainian government
+May|33|YT:53|NONE|Korean|Criticizes South Korean parties and government
+May|34|YT:43|NONE|Korean|Supports South Korean government; criticizes a South Korean party
+May|35|YT:12|NONE|Indonesian|Supports an Indonesian party
+May|36|YT:11|NONE|Ukrainian|Supports Ukrainian government
+May|37|YT:19|NONE|Polish|Criticizes a Polish party and Polish government
+May|38|YT:63|NONE|Indonesian|Supports Indonesian government
+May|39|YT:21|NONE|English, Khmer|Criticizes Thailand
+May|40|YT:15|NONE|English, Filipino|Supports Philippine government
+May|41|YT:18|NONE|Bangla|Criticizes a Bangladeshi party and government
+May|42|YT:38|NONE|Spanish|Supports a Spanish party; criticizes Spanish government
+May|43|YT:37|NONE|Korean|Supports a South Korean party and government
+May|44|YT:68|NONE|Urdu|Criticizes Pakistani government
+May|45|YT:21|NONE|Korean|Both supports and criticizes South Korean government
+May|46|YT:17|NONE|Indonesian|Supports an Indonesian party
+May|47|YT:20|NONE|Korean|Supports South Korean government
+May|48|YT:123|NONE|Indonesian|Criticizes Indonesian government
+May|49|YT:142|NONE|Korean|Criticizes South Korean government
+May|50|YT:36|NONE|Polish|Supports a Polish party
+May|51|YT:310|NONE|Ukrainian|Supports Ukraine
+May|52|YT:39|NONE|German|Criticizes European Union
+May|53|YT:44|NONE|Thai|Supports a Thai party and government; criticizes another Thai party
+May|54|YT:77|NONE|English, Khmer|Criticizes Thailand
+May|55|YT:21|NONE|French|Supportive of the Republic of Congo government
+May|56|YT:51|NONE|Korean|Supports South Korean government
+May|57|YT:78|NONE|Indonesian|Supports an Indonesian official and party; criticizes other officials and government
+May|58|YT:29|NONE|Bangla, English|Criticizes a Bangladeshi party and government
+May|59|YT:16|NONE|Polish|Criticizes Polish government
+May|60|YT:17|NONE|Bengali|Supports Bangladesh
+Jun|1|YT:123|Armenia|Armenian|Supports an Armenian party
+Jun|2|YT:25|Azerbaijan|Azerbaijani, English, German|Criticizes Azerbaijani political figures
+Jun|3|YT:12|Belarus|Polish, Russian|Supports Belarus
+Jun|4|YT:14|Canada|English|Supports Canada; criticizes UK
+Jun|5|YT:1|China|English, Chinese|Criticizes Philippines
+Jun|6|YT:45|Denmark|English|Supports EU; criticizes Russia and US
+Jun|7|YT:10|NONE|French|Supportive of Ivory Coast
+Jun|8|YT:35|Hong Kong|Cantonese, English|Supports US and Ukraine; criticizes China
+Jun|9|YT:52|India|English, Tamil|Supports an Indian party
+Jun|10|YT:36|India|English, Hindi, Punjabi|Supports an Indian party
+Jun|11|YT:103|India|English, Hindi, Punjabi|Supports Indian political figures; criticizes an Indian party
+Jun|12|YT:302|NONE|Indonesian|Supports Indonesian government
+Jun|13|YT:2|Iran|Azerbaijani, Dari, Farsi|Supports Iran; criticizes Israel and US
+Jun|14|ADS:2;BLOG:2;YT:2|Iran|English, Hindi|Supports Palestine; criticizes Israel
+Jun|15|YT:2|Iran|Azerbaijani, Dari, Farsi|Supports Iran; criticizes Israel and US
+Jun|16|YT:22|NONE|Korean|Criticizes South Korean party and government
+Jun|17|YT:13|NONE|Korean|Criticizes South Korean government
+Jun|18|YT:74|Hungary|Hungarian|Supports a Hungarian party
+Jun|19|YT:19|Russia|Armenian|Supports Russia; criticizes Armenian government, EU, US
+Jun|20|YT:13|Russia|Armenian, English, Ukrainian, Russian|Supports Russia; criticizes Armenian government, Ukraine, US
+Jun|21|YT:6|Russia|Armenian, Russian, Spanish|Supports Russia; criticizes Armenian government, EU, West
+Jun|22|YT:3|Russia|Portuguese|Supports Russia; criticizes Ukraine
+Jun|23|YT:2|Russia|French, German|Supports European parties; criticizes EU and Ukraine
+Jun|24|YT:1|Russia|Romanian|Supports Russia; criticizes Moldovan government
+Jun|25|YT:1|Russia|Spanish|Supports Russia; criticizes EU, NATO, Ukraine, US
+Jun|26|YT:1|Russia|Armenian, Russian, Spanish|Supports Russia; criticizes Armenian government, EU, West
+Jun|27|YT:1|Russia|Moldovan|Supports Russia; criticizes Moldovan government
+Jun|28|YT:8|Russia|English, German, Russian, Spanish|Supports Russia; criticizes US, Ukraine, Israel, EU, Moldova
+Jun|29|YT:46|United States|English|Criticizes Israel and US
+Jun|30|YT:74|United States|English|Criticizes US
+Jun|31|YT:34|NONE|Spanish|Supports Peruvian government
+Jun|32|YT:34|NONE|Spanish|Supports Mexican government
+Jun|33|YT:6|Azerbaijan|Azerbaijani|Supports Azerbaijan; criticizes Armenia and Azerbaijani government critics
+Jun|34|YT:2320|PRC|Chinese, English|Content on China and US foreign affairs
+Jun|35|YT:598|Russia|Russian|Supports Russia; criticizes Moldova
+Jun|36|YT:463|Russia|Russian|Supports Russia; criticizes Ukraine, NATO, West
+Jun|37|YT:22|NONE|Spanish|Supports Argentinian government
+Jun|38|YT:25|NONE|English|Supportive of the Burkina Faso government
+Jun|39|YT:52|NONE|Indonesian|Criticizes Indonesian government
+Jun|40|YT:28|NONE|Spanish|Supports Venezuelan government
+Jun|41|YT:25|NONE|Thai|Supports Thai monarchy; criticizes a Thai party
+Jun|42|YT:45|NONE|Japanese|Supports China
+Jun|43|YT:25|NONE|Korean|Criticizes South Korean government and a South Korean party
+Jun|44|YT:21|NONE|Bengali|Supports Bangladesh
+Jun|45|YT:26|NONE|Thai|Criticizes a Thai party
+Jun|46|YT:22|NONE|Japanese|Criticizes Japanese government and a Japanese party
+Jun|47|YT:21|NONE|Khmer|Supports Indonesia
+Jun|48|YT:15|NONE|Uzbek|Supports Uzbekistan government
+Jun|49|YT:22|NONE|Chinese|Supports one Taiwanese party; criticizes another
+Jun|50|YT:24|NONE|Turkish|Criticizes a Turkish party and government
+Jun|51|YT:28|NONE|Spanish|Supports Argentine government, a Spanish party, and US government; criticizes Spanish government
+Jun|52|YT:71|NONE|Indonesian|Supports Indonesia
+Jun|53|YT:45|NONE|Indonesian|Supports Indonesia
+Jun|54|YT:25|NONE|Spanish|Supports Paraguayan government
+Jun|55|YT:30|NONE|Japanese|Supports Japanese government
+Jun|56|YT:17|NONE|Indonesian|Supports Indonesia
+Jun|57|YT:23|NONE|Khmer|Criticizes Malaysian government
+Jun|58|YT:35|NONE|Turkish|Supports Russia; criticizes Middle East and Ukraine
+Jun|59|YT:23|NONE|Italian|Criticizes Italian government
+Jun|60|YT:24|NONE|English, Japanese|Supports Japanese government; criticizes a Japanese party
+Jun|61|YT:15|NONE|Japanese|Supports Japan and Ukraine
+Jun|62|YT:37|NONE|Indonesian|Supports Indonesia
+Jun|63|YT:12|NONE|Indonesian|Supports Indonesian government
+Jun|64|YT:18|NONE|Armenian|Criticizes an Armenian party; supports Armenian government
