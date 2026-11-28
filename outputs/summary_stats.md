@@ -43,10 +43,11 @@ Google YouTube channels: 281 of 59,939 terminated channels were in SSA-related e
 
 ## Independent evidence match status
 
-- no_corresponding_disclosure: 4
 - possible_overlap_unconfirmed: 3
+- no_corresponding_disclosure: 3
 - different_actor: 1
 - linked_pre_window: 1
+- platform_supported_no_platform_disclosure: 1
 - partial_thematic: 1
 - to_code: 1
 - context_only: 1
