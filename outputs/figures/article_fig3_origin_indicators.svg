@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="252pt" viewBox="0 0 518.4 252" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T23:15:51.878553</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 252 
+L 518.4 252 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 142.72848 122.01 
+L 229.22352 122.01 
+L 229.22352 80.43 
+L 142.72848 80.43 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #cce3fd"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 234.74448 122.01 
+L 321.23952 122.01 
+L 321.23952 80.43 
+L 234.74448 80.43 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #338ced"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 326.76048 122.01 
+L 413.25552 122.01 
+L 413.25552 80.43 
+L 326.76048 80.43 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 418.77648 122.01 
+L 505.27152 122.01 
+L 505.27152 80.43 
+L 418.77648 80.43 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 142.72848 168.21 
+L 229.22352 168.21 
+L 229.22352 126.63 
+L 142.72848 126.63 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #efefef"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 234.74448 168.21 
+L 321.23952 168.21 
+L 321.23952 126.63 
+L 234.74448 126.63 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #efefef"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 326.76048 168.21 
+L 413.25552 168.21 
+L 413.25552 126.63 
+L 326.76048 126.63 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 418.77648 168.21 
+L 505.27152 168.21 
+L 505.27152 126.63 
+L 418.77648 126.63 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #0e3d7e"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 142.72848 214.41 
+L 229.22352 214.41 
+L 229.22352 172.83 
+L 142.72848 172.83 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #efefef"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 234.74448 214.41 
+L 321.23952 214.41 
+L 321.23952 172.83 
+L 234.74448 172.83 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #ffffff; stroke: #cccccc; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 326.76048 214.41 
+L 413.25552 214.41 
+L 413.25552 172.83 
+L 326.76048 172.83 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #cce3fd"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 418.77648 214.41 
+L 505.27152 214.41 
+L 505.27152 172.83 
+L 418.77648 172.83 
+z
+" clip-path="url(#pd3da1168cd)" style="fill: #ffffff; stroke: #cccccc; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 324 216.72 
+L 324 78.12 
+" clip-path="url(#pd3da1168cd)" style="fill: none; stroke: #555555; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="132.60672" y="104.312041" transform="rotate(-0 132.60672 104.312041)">Origin country named</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="185.976" y="100.237695" transform="rotate(-0 185.976 100.237695)">1 of 8</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="185.976" y="114.574271" transform="rotate(-0 185.976 114.574271)">13%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="277.992" y="100.237695" transform="rotate(-0 277.992 100.237695)">154 of 243</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="277.992" y="114.574271" transform="rotate(-0 277.992 114.574271)">63%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="370.008" y="100.237695" transform="rotate(-0 370.008 100.237695)">4 of 4</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="370.008" y="114.574271" transform="rotate(-0 370.008 114.574271)">100%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="462.024" y="100.237695" transform="rotate(-0 462.024 100.237695)">6 of 6</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="462.024" y="114.574271" transform="rotate(-0 462.024 114.574271)">100%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: end; fill: #191919" x="132.60672" y="150.512041" transform="rotate(-0 132.60672 150.512041)">Any indicator published</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="185.976" y="146.437695" transform="rotate(-0 185.976 146.437695)">0 of 8</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="185.976" y="160.774271" transform="rotate(-0 185.976 160.774271)">0%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="277.992" y="146.437695" transform="rotate(-0 277.992 146.437695)">0 of 243</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="277.992" y="160.774271" transform="rotate(-0 277.992 160.774271)">0%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="370.008" y="146.437695" transform="rotate(-0 370.008 146.437695)">3 of 4</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="370.008" y="160.774271" transform="rotate(-0 370.008 160.774271)">75%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="462.024" y="146.437695" transform="rotate(-0 462.024 146.437695)">5 of 6</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="462.024" y="160.774271" transform="rotate(-0 462.024 160.774271)">83%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(52.747892 191.569707)">Indicators cover the</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(46.347657 201.854375)">African-facing assets</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="185.976" y="192.637695" transform="rotate(-0 185.976 192.637695)">0 of 8</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="185.976" y="206.974271" transform="rotate(-0 185.976 206.974271)">0%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="277.992" y="196.348271" transform="rotate(-0 277.992 196.348271)">not applicable</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 600; font-size: 10px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="370.008" y="192.637695" transform="rotate(-0 370.008 192.637695)">1 of 4</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #191919" x="370.008" y="206.974271" transform="rotate(-0 370.008 206.974271)">25%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.5px; font-family: 'Inter'; text-anchor: middle; fill: #555555" x="462.024" y="196.348271" transform="rotate(-0 462.024 196.348271)">not applicable</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(170.369867 61.165039)">Google:</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(156.41725 71.449707)">African entries</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(262.385867 61.165039)">Google:</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(246.831531 71.449707)">all other entries</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(358.669133 61.165039)">Meta:</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(335.610891 71.449707)">African networks</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(450.685133 61.165039)">Meta:</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #191919" transform="translate(426.025172 71.449707)">all other networks</text>
+   </g>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 600; font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #191919" x="7.776" y="22.480625" transform="rotate(-0 7.776 22.480625)">Origin and indicators: African entries vs. the rest</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 7px; font-family: 'Inter'; fill: #555555" transform="translate(7.776 236.801797)">Google: Q2 and Q3 2026 bulletins. Meta: H2 2026 network summaries; the six others include one citing unnamed 'African nations'.</text>
+   <text style="font-size: 7px; font-family: 'Inter'; fill: #555555" transform="translate(7.776 245.271523)">Compare within each company, not across them. Source: AIOTA pilot dataset.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd3da1168cd">
+   <rect x="139.968" y="78.12" width="368.064" height="138.6"/>
+  </clipPath>
+ </defs>
+</svg>

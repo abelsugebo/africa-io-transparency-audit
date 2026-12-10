@@ -19,7 +19,7 @@ data/raw/        primary-source snapshots and transcriptions (Google bulletins; 
 data/processed/  aiota_entries.csv (265 coded records), independent_evidence.csv (12 items)
 docs/            CODEBOOK.md (definitions, rules, limitations), SOURCES.md
 verification/    live-page extractions of the Google bulletins and the comparison script
-scripts/         build_dataset.py, analyze.py
+scripts/         build_dataset.py, analyze.py, article_figures.py
 outputs/         summary_stats.md/.json, disclosure_quality_matrix.csv, figures/
 AIOTA_pilot_dataset.xlsx  the same data as a workbook
 ```
@@ -30,8 +30,19 @@ AIOTA_pilot_dataset.xlsx  the same data as a workbook
 pip install -r requirements.txt
 python scripts/build_dataset.py   # raw -> data/processed/aiota_entries.csv
 python scripts/analyze.py         # statistics, matrix, figures
+python scripts/article_figures.py # article Figures 2 and 3
 python scripts/build_workbook.py  # AIOTA_pilot_dataset.xlsx (formulas compute when opened in Excel)
 ```
+
+## Figures in the article
+
+| Article | File in `outputs/figures/` | Data behind it |
+|---|---|---|
+| Figure 1 | `fig1_ssa_visibility` | `summary_stats.json` (visibility) |
+| Figure 2 | `article_fig2_russia_network` | record META-H2-09 in `aiota_entries.csv`; Meta indicator file in `data/raw/meta_threat_research_indicators/` |
+| Figure 3 | `article_fig3_origin_indicators` | three rows of `disclosure_quality_matrix.csv` |
+
+`fig2_disclosure_quality` is the full seven-row matrix; the article uses the three-row version.
 
 ## Before publication
 
